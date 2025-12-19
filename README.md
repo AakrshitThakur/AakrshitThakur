@@ -27,38 +27,31 @@ A MERN stack–based web application for organizing and storing your valuable li
 **Frontend:**
 
 ```
-JavaScript | React.js | Next.js | TypeScript | Canvas API | Tailwind CSS
-Shadcn/ui | Framer Motion | Bootstrap
-
+JavaScript | React.js | Next.js | TypeScript | Canvas API | Tailwind CSS | Shadcn/ui | Framer Motion | Bootstrap
 ```
 
 **Backend:**
 
 ```
 Node.js | Express.js | WebSockets | PHP
-
 ```
 
 **Databases:**
 
 ```
 MongoDB | PostgreSQL | MySQL
-
 ```
 
 **DevOps & Tools:**
 
 ```
-Git | GitHub | CI/CD | AWS EC2 | Turborepo | Postman | Cloudinary
-Redux Toolkit | Zod | Netlify | Render | Vercel | Socket.io | Prisma
-
+Git | GitHub | CI/CD | AWS EC2 | Turborepo | Postman | Cloudinary | Redux Toolkit | Zod | Netlify | Render | Vercel | Socket.io | Prisma
 ```
 
 **Programming:**
 
 ```
 C | C++ | Data Structures & Algorithms
-
 ```
 
 ## 🎓 Education
